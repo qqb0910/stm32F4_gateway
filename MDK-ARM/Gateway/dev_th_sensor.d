@@ -1,0 +1,43 @@
+gateway\dev_th_sensor.o: ..\Device\Dev_TH_SENSOR.c
+gateway\dev_th_sensor.o: ..\Device\Dev_TH_SENSOR.h
+gateway\dev_th_sensor.o: ../Middle/Mid_DevDriver.h
+gateway\dev_th_sensor.o: ../Core/Inc/main.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+gateway\dev_th_sensor.o: ../Core/Inc/stm32f4xx_hal_conf.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+gateway\dev_th_sensor.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+gateway\dev_th_sensor.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+gateway\dev_th_sensor.o: ../Drivers/CMSIS/Include/core_cm4.h
+gateway\dev_th_sensor.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+gateway\dev_th_sensor.o: ../Drivers/CMSIS/Include/cmsis_version.h
+gateway\dev_th_sensor.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+gateway\dev_th_sensor.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+gateway\dev_th_sensor.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+gateway\dev_th_sensor.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+gateway\dev_th_sensor.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+gateway\dev_th_sensor.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+gateway\dev_th_sensor.o: ../Middle/Mid_Modbus.h
+gateway\dev_th_sensor.o: ../Config/Cfg_Device.h
+gateway\dev_th_sensor.o: ../Config/Cfg_RS485.h
+gateway\dev_th_sensor.o: ../Core/Inc/usart.h
+gateway\dev_th_sensor.o: ../App/App_Modbus.h
+gateway\dev_th_sensor.o: ../Com/Com_Debug.h
+gateway\dev_th_sensor.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

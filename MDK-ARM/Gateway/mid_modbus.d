@@ -1,0 +1,51 @@
+gateway\mid_modbus.o: ..\Middle\Mid_Modbus.c
+gateway\mid_modbus.o: ..\Middle\Mid_Modbus.h
+gateway\mid_modbus.o: ../Core/Inc/main.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+gateway\mid_modbus.o: ../Core/Inc/stm32f4xx_hal_conf.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+gateway\mid_modbus.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+gateway\mid_modbus.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+gateway\mid_modbus.o: ../Drivers/CMSIS/Include/core_cm4.h
+gateway\mid_modbus.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+gateway\mid_modbus.o: ../Drivers/CMSIS/Include/cmsis_version.h
+gateway\mid_modbus.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+gateway\mid_modbus.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+gateway\mid_modbus.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+gateway\mid_modbus.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+gateway\mid_modbus.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+gateway\mid_modbus.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+gateway\mid_modbus.o: ..\Middle\Mid_RS485.h
+gateway\mid_modbus.o: ../FreeRTOS/Include/FreeRTOS.h
+gateway\mid_modbus.o: ../FreeRTOS/Include/FreeRTOSConfig.h
+gateway\mid_modbus.o: ../FreeRTOS/Include/projdefs.h
+gateway\mid_modbus.o: ../FreeRTOS/Include/portable.h
+gateway\mid_modbus.o: ../FreeRTOS/Include/deprecated_definitions.h
+gateway\mid_modbus.o: ../FreeRTOS/Include/portmacro.h
+gateway\mid_modbus.o: ../FreeRTOS/Include/mpu_wrappers.h
+gateway\mid_modbus.o: ../Com/Com_Debug.h
+gateway\mid_modbus.o: ../Core/Inc/usart.h
+gateway\mid_modbus.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+gateway\mid_modbus.o: ../Config/Gateway_Config.h
+gateway\mid_modbus.o: ../FreeRTOS/Include/task.h
+gateway\mid_modbus.o: ../FreeRTOS/Include/list.h
+gateway\mid_modbus.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

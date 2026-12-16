@@ -1,0 +1,36 @@
+gateway\iwdg.o: ../Core/Src/iwdg.c
+gateway\iwdg.o: ../Core/Inc/iwdg.h
+gateway\iwdg.o: ../Core/Inc/main.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+gateway\iwdg.o: ../Core/Inc/stm32f4xx_hal_conf.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+gateway\iwdg.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+gateway\iwdg.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+gateway\iwdg.o: ../Drivers/CMSIS/Include/core_cm4.h
+gateway\iwdg.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+gateway\iwdg.o: ../Drivers/CMSIS/Include/cmsis_version.h
+gateway\iwdg.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+gateway\iwdg.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+gateway\iwdg.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+gateway\iwdg.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+gateway\iwdg.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+gateway\iwdg.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h

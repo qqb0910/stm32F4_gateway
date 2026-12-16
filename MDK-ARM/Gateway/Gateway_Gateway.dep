@@ -1,0 +1,1845 @@
+Dependencies for Project 'Gateway', Target 'Gateway': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (startup_stm32f407xx.s)(0x6B18C2AA)(--cpu Cortex-M4.fp.sp -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"--pd "__UVISION_VERSION SETA 534" --pd "_RTE_ SETA 1" --pd "STM32F407xx SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32f407xx.lst --xref -o gateway\startup_stm32f407xx.o --depend gateway\startup_stm32f407xx.d)
+F (../Core/Src/main.c)(0x6B18C2A7)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\main.o --omf_browse gateway\main.crf --depend gateway\main.d)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Core/Inc/dma.h)(0x6B125566)
+I (../Core/Inc/iwdg.h)(0x6B18C2A6)
+I (../Core/Inc/spi.h)(0x6B1759E7)
+I (../Core/Inc/usart.h)(0x6B125566)
+I (../Core/Inc/gpio.h)(0x6B1226C1)
+I (../Com/Com_Debug.h)(0x6B1228D0)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (../App/App_Task.h)(0x6B17B447)
+I (../Int/MQTT/mqtt_interface.h)(0x63EF80B6)
+F (../Core/Src/gpio.c)(0x6B1759E5)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\gpio.o --omf_browse gateway\gpio.crf --depend gateway\gpio.d)
+I (../Core/Inc/gpio.h)(0x6B1226C1)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Core/Src/dma.c)(0x6B125566)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\dma.o --omf_browse gateway\dma.crf --depend gateway\dma.d)
+I (../Core/Inc/dma.h)(0x6B125566)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Core/Src/iwdg.c)(0x6B18C2A6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\iwdg.o --omf_browse gateway\iwdg.crf --depend gateway\iwdg.d)
+I (../Core/Inc/iwdg.h)(0x6B18C2A6)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Core/Src/spi.c)(0x6B1796A8)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\spi.o --omf_browse gateway\spi.crf --depend gateway\spi.d)
+I (../Core/Inc/spi.h)(0x6B1759E7)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Core/Src/usart.c)(0x6B12574F)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\usart.o --omf_browse gateway\usart.crf --depend gateway\usart.d)
+I (../Core/Inc/usart.h)(0x6B125566)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Core/Src/stm32f4xx_it.c)(0x6B125566)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_it.o --omf_browse gateway\stm32f4xx_it.crf --depend gateway\stm32f4xx_it.d)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_it.h)(0x6B125566)
+F (../Core/Src/stm32f4xx_hal_msp.c)(0x6B1226C1)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_msp.o --omf_browse gateway\stm32f4xx_hal_msp.crf --depend gateway\stm32f4xx_hal_msp.d)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Core/Src/stm32f4xx_hal_timebase_tim.c)(0x6B122CBD)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_timebase_tim.o --omf_browse gateway\stm32f4xx_hal_timebase_tim.crf --depend gateway\stm32f4xx_hal_timebase_tim.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_iwdg.o --omf_browse gateway\stm32f4xx_hal_iwdg.crf --depend gateway\stm32f4xx_hal_iwdg.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_rcc.o --omf_browse gateway\stm32f4xx_hal_rcc.crf --depend gateway\stm32f4xx_hal_rcc.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_rcc_ex.o --omf_browse gateway\stm32f4xx_hal_rcc_ex.crf --depend gateway\stm32f4xx_hal_rcc_ex.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_flash.o --omf_browse gateway\stm32f4xx_hal_flash.crf --depend gateway\stm32f4xx_hal_flash.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_flash_ex.o --omf_browse gateway\stm32f4xx_hal_flash_ex.crf --depend gateway\stm32f4xx_hal_flash_ex.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_flash_ramfunc.o --omf_browse gateway\stm32f4xx_hal_flash_ramfunc.crf --depend gateway\stm32f4xx_hal_flash_ramfunc.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_gpio.o --omf_browse gateway\stm32f4xx_hal_gpio.crf --depend gateway\stm32f4xx_hal_gpio.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_dma_ex.o --omf_browse gateway\stm32f4xx_hal_dma_ex.crf --depend gateway\stm32f4xx_hal_dma_ex.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_dma.o --omf_browse gateway\stm32f4xx_hal_dma.crf --depend gateway\stm32f4xx_hal_dma.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_pwr.o --omf_browse gateway\stm32f4xx_hal_pwr.crf --depend gateway\stm32f4xx_hal_pwr.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_pwr_ex.o --omf_browse gateway\stm32f4xx_hal_pwr_ex.crf --depend gateway\stm32f4xx_hal_pwr_ex.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_cortex.o --omf_browse gateway\stm32f4xx_hal_cortex.crf --depend gateway\stm32f4xx_hal_cortex.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal.o --omf_browse gateway\stm32f4xx_hal.crf --depend gateway\stm32f4xx_hal.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_exti.o --omf_browse gateway\stm32f4xx_hal_exti.crf --depend gateway\stm32f4xx_hal_exti.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_spi.o --omf_browse gateway\stm32f4xx_hal_spi.crf --depend gateway\stm32f4xx_hal_spi.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_tim.o --omf_browse gateway\stm32f4xx_hal_tim.crf --depend gateway\stm32f4xx_hal_tim.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_tim_ex.o --omf_browse gateway\stm32f4xx_hal_tim_ex.crf --depend gateway\stm32f4xx_hal_tim_ex.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c)(0x6954D825)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stm32f4xx_hal_uart.o --omf_browse gateway\stm32f4xx_hal_uart.crf --depend gateway\stm32f4xx_hal_uart.d)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (../Core/Src/system_stm32f4xx.c)(0x6954D826)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\system_stm32f4xx.o --omf_browse gateway\system_stm32f4xx.crf --depend gateway\system_stm32f4xx.d)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+F (..\Com\Com_Debug.c)(0x6B1228D0)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\com_debug.o --omf_browse gateway\com_debug.crf --depend gateway\com_debug.d)
+I (..\Com\Com_Debug.h)(0x6B1228D0)
+I (../Core/Inc/usart.h)(0x6B125566)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+F (..\Com\cJSON.c)(0x6642C1DF)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\cjson.o --omf_browse gateway\cjson.crf --depend gateway\cjson.d)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\math.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\limits.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\ctype.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\float.h)(0x5E8E3CC2)
+I (..\Com\cJSON.h)(0x6642C1DF)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+F (..\Int\Led.c)(0x6B165BD9)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\led.o --omf_browse gateway\led.crf --depend gateway\led.d)
+I (..\Int\Led.h)(0x6B165BD8)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Core/Inc/gpio.h)(0x6B1226C1)
+F (..\Int\RS485.c)(0x6B17BF97)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\rs485.o --omf_browse gateway\rs485.crf --depend gateway\rs485.d)
+I (..\Int\RS485.h)(0x6B127013)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Config/Gateway_Config.h)(0x6B18C64D)
+I (../Core/Inc/usart.h)(0x6B125566)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\Int_Net.c)(0x6B17BF68)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\int_net.o --omf_browse gateway\int_net.crf --depend gateway\int_net.d)
+I (..\Int\Int_Net.h)(0x6B17BFFF)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Config/Gateway_Config.h)(0x6B18C64D)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Core/Inc/usart.h)(0x6B125566)
+I (../Com/Com_Debug.h)(0x6B1228D0)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (../Core/Inc/spi.h)(0x6B1759E7)
+I (..\Int\wizchip_conf.h)(0x6B1764DE)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../Core/Inc/gpio.h)(0x6B1226C1)
+I (..\Int\W5500/w5500.h)(0x63EF80B6)
+I (../Int/wizchip_conf.h)(0x6B1764DE)
+I (..\Int\socket.h)(0x63EF80B6)
+I (../FreeRTOS/Include/semphr.h)(0x6A88A280)
+I (../FreeRTOS/Include/queue.h)(0x6A88A280)
+F (..\Int\wizchip_conf.c)(0x6B176F5A)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\wizchip_conf.o --omf_browse gateway\wizchip_conf.crf --depend gateway\wizchip_conf.d)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (..\Int\wizchip_conf.h)(0x6B1764DE)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../Core/Inc/spi.h)(0x6B1759E7)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Core/Inc/gpio.h)(0x6B1226C1)
+I (..\Int\W5500/w5500.h)(0x63EF80B6)
+I (../Int/wizchip_conf.h)(0x6B1764DE)
+F (..\Int\socket.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\socket.o --omf_browse gateway\socket.crf --depend gateway\socket.d)
+I (..\Int\socket.h)(0x63EF80B6)
+I (..\Int\wizchip_conf.h)(0x6B1764DE)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../Core/Inc/spi.h)(0x6B1759E7)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Core/Inc/gpio.h)(0x6B1226C1)
+I (..\Int\W5500/w5500.h)(0x63EF80B6)
+I (../Int/wizchip_conf.h)(0x6B1764DE)
+F (..\Int\W5500\w5500.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\w5500.o --omf_browse gateway\w5500.crf --depend gateway\w5500.d)
+I (..\Int\W5500\w5500.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Int/wizchip_conf.h)(0x6B1764DE)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../Core/Inc/spi.h)(0x6B1759E7)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Core/Inc/gpio.h)(0x6B1226C1)
+I (../Int/W5500/w5500.h)(0x63EF80B6)
+F (..\Int\Int_MQTT.c)(0x6B18BFA1)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\int_mqtt.o --omf_browse gateway\int_mqtt.crf --depend gateway\int_mqtt.d)
+I (..\Int\Int_MQTT.h)(0x6B17C502)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Core/Inc/spi.h)(0x6B1759E7)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (..\Int\wizchip_conf.h)(0x6B1764DE)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../Core/Inc/gpio.h)(0x6B1226C1)
+I (..\Int\W5500/w5500.h)(0x63EF80B6)
+I (../Int/wizchip_conf.h)(0x6B1764DE)
+I (..\Int\socket.h)(0x63EF80B6)
+I (../Int/MQTT/MQTTClient.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTPacket.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTConnect.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTPublish.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTSubscribe.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTUnsubscribe.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTFormat.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (../Int/MQTT/mqtt_interface.h)(0x63EF80B6)
+I (../Com/Com_Debug.h)(0x6B1228D0)
+I (../Core/Inc/usart.h)(0x6B125566)
+I (..\Int\Int_Net.h)(0x6B17BFFF)
+I (../Config/Gateway_Config.h)(0x6B18C64D)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\App\App_Task.c)(0x6B18C327)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\app_task.o --omf_browse gateway\app_task.crf --depend gateway\app_task.d)
+I (..\App\App_Task.h)(0x6B17B447)
+I (../Config/Gateway_Config.h)(0x6B18C64D)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Core/Inc/usart.h)(0x6B125566)
+I (..\App\App_Device.h)(0x6B17C45E)
+I (../Int/Int_Net.h)(0x6B17BFFF)
+I (../Int/Int_MQTT.h)(0x6B17C502)
+I (../Core/Inc/spi.h)(0x6B1759E7)
+I (../Int/wizchip_conf.h)(0x6B1764DE)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../Core/Inc/gpio.h)(0x6B1226C1)
+I (../Int/W5500/w5500.h)(0x63EF80B6)
+I (../Int/socket.h)(0x63EF80B6)
+I (../Int/MQTT/MQTTClient.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTPacket.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTConnect.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTPublish.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTSubscribe.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTUnsubscribe.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/MQTTFormat.h)(0x63EF80B6)
+I (../Int/MQTT/./MQTTPacket/src/StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (../Int/MQTT/mqtt_interface.h)(0x63EF80B6)
+I (../Com/Com_Debug.h)(0x6B1228D0)
+I (../Middle/Mid_RS485.h)(0x6B165BE3)
+I (../Int/Led.h)(0x6B165BD8)
+I (../FreeRTOS/Include/queue.h)(0x6A88A280)
+I (../Core/Inc/iwdg.h)(0x6B18C2A6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\App\App_Device.c)(0x6B18A992)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\app_device.o --omf_browse gateway\app_device.crf --depend gateway\app_device.d)
+I (..\App\App_Device.h)(0x6B17C45E)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Config/Gateway_Config.h)(0x6B18C64D)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Core/Inc/usart.h)(0x6B125566)
+I (../Middle/Mid_Modbus.h)(0x6B17BF76)
+I (../Com/Com_Debug.h)(0x6B1228D0)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../FreeRTOS/Include/semphr.h)(0x6A88A280)
+I (../FreeRTOS/Include/queue.h)(0x6A88A280)
+F (..\FreeRTOS\Source\croutine.c)(0x6A88A280)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\croutine.o --omf_browse gateway\croutine.crf --depend gateway\croutine.d)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../FreeRTOS/Include/croutine.h)(0x6A88A280)
+F (..\FreeRTOS\Source\event_groups.c)(0x6A88A280)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\event_groups.o --omf_browse gateway\event_groups.crf --depend gateway\event_groups.d)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../FreeRTOS/Include/timers.h)(0x6A88A280)
+I (../FreeRTOS/Include/event_groups.h)(0x6A88A280)
+F (..\FreeRTOS\Source\heap_4.c)(0x6A88A280)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\heap_4.o --omf_browse gateway\heap_4.crf --depend gateway\heap_4.d)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+F (..\FreeRTOS\Source\list.c)(0x6A88A280)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\list.o --omf_browse gateway\list.crf --depend gateway\list.d)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+F (..\FreeRTOS\Source\port.c)(0x6A88A280)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\port.o --omf_browse gateway\port.crf --depend gateway\port.d)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+F (..\FreeRTOS\Source\queue.c)(0x6A88A280)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\queue.o --omf_browse gateway\queue.crf --depend gateway\queue.d)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../FreeRTOS/Include/queue.h)(0x6A88A280)
+F (..\FreeRTOS\Source\stream_buffer.c)(0x6A88A280)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\stream_buffer.o --omf_browse gateway\stream_buffer.crf --depend gateway\stream_buffer.d)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../FreeRTOS/Include/stream_buffer.h)(0x6A88A280)
+F (..\FreeRTOS\Source\tasks.c)(0x6A88A280)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\tasks.o --omf_browse gateway\tasks.crf --depend gateway\tasks.d)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../FreeRTOS/Include/timers.h)(0x6A88A280)
+I (../FreeRTOS/Include/stack_macros.h)(0x6A88A280)
+F (..\FreeRTOS\Source\timers.c)(0x6A88A280)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\timers.o --omf_browse gateway\timers.crf --depend gateway\timers.d)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../FreeRTOS/Include/queue.h)(0x6A88A280)
+I (../FreeRTOS/Include/timers.h)(0x6A88A280)
+F (..\Middle\Mid_RS485.c)(0x6B16533A)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mid_rs485.o --omf_browse gateway\mid_rs485.crf --depend gateway\mid_rs485.d)
+I (..\Middle\Mid_RS485.h)(0x6B165BE3)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../Int/RS485.h)(0x6B127013)
+I (../FreeRTOS/Include/queue.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../FreeRTOS/Include/semphr.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Middle\Mid_Modbus.c)(0x6B17C25D)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mid_modbus.o --omf_browse gateway\mid_modbus.crf --depend gateway\mid_modbus.d)
+I (..\Middle\Mid_Modbus.h)(0x6B17BF76)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (..\Middle\Mid_RS485.h)(0x6B165BE3)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../Com/Com_Debug.h)(0x6B1228D0)
+I (../Core/Inc/usart.h)(0x6B125566)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (../Config/Gateway_Config.h)(0x6B18C64D)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\MQTT\MQTTClient.c)(0x6B18C824)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttclient.o --omf_browse gateway\mqttclient.crf --depend gateway\mqttclient.d)
+I (..\Int\MQTT\MQTTClient.h)(0x63EF80B6)
+I (..\Int\MQTT\./MQTTPacket/src/MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\./MQTTPacket/src/MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\./MQTTPacket/src/MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\./MQTTPacket/src/MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\./MQTTPacket/src/MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\./MQTTPacket/src/MQTTFormat.h)(0x63EF80B6)
+I (..\Int\MQTT\./MQTTPacket/src/StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (..\Int\MQTT\mqtt_interface.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+F (..\Int\MQTT\mqtt_interface.c)(0x6B18ABF7)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqtt_interface.o --omf_browse gateway\mqtt_interface.crf --depend gateway\mqtt_interface.d)
+I (..\Int\MQTT\mqtt_interface.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8E3CC2)
+I (../Int/wizchip_conf.h)(0x6B1764DE)
+I (../FreeRTOS/Include/FreeRTOS.h)(0x6A88A280)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stddef.h)(0x5E8E3CC2)
+I (../FreeRTOS/Include/FreeRTOSConfig.h)(0x6B12307D)
+I (../FreeRTOS/Include/projdefs.h)(0x6A88A280)
+I (../FreeRTOS/Include/portable.h)(0x6A88A280)
+I (../FreeRTOS/Include/deprecated_definitions.h)(0x6A88A280)
+I (../FreeRTOS/Include/portmacro.h)(0x6A88A280)
+I (../FreeRTOS/Include/mpu_wrappers.h)(0x6A88A280)
+I (../FreeRTOS/Include/task.h)(0x6A88A280)
+I (../FreeRTOS/Include/list.h)(0x6A88A280)
+I (../Core/Inc/spi.h)(0x6B1759E7)
+I (../Core/Inc/main.h)(0x6B1759E8)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h)(0x6954D825)
+I (../Core/Inc/stm32f4xx_hal_conf.h)(0x6B18C2A7)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h)(0x6954D825)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h)(0x6954D825)
+I (../Drivers/CMSIS/Include/core_cm4.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6954D826)
+I (../Drivers/CMSIS/Include/mpu_armv7.h)(0x6954D826)
+I (../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_iwdg.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_spi.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h)(0x6954D825)
+I (../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h)(0x6954D825)
+I (../Core/Inc/gpio.h)(0x6B1226C1)
+I (../Int/W5500/w5500.h)(0x63EF80B6)
+I (../Int/socket.h)(0x63EF80B6)
+F (..\Int\MQTT\MQTTPacket\src\MQTTConnectClient.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttconnectclient.o --omf_browse gateway\mqttconnectclient.crf --depend gateway\mqttconnectclient.d)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTFormat.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\MQTT\MQTTPacket\src\MQTTConnectServer.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttconnectserver.o --omf_browse gateway\mqttconnectserver.crf --depend gateway\mqttconnectserver.d)
+I (..\Int\MQTT\MQTTPacket\src\StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTFormat.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\MQTT\MQTTPacket\src\MQTTDeserializePublish.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttdeserializepublish.o --omf_browse gateway\mqttdeserializepublish.crf --depend gateway\mqttdeserializepublish.d)
+I (..\Int\MQTT\MQTTPacket\src\StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTFormat.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\MQTT\MQTTPacket\src\MQTTFormat.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttformat.o --omf_browse gateway\mqttformat.crf --depend gateway\mqttformat.d)
+I (..\Int\MQTT\MQTTPacket\src\StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTFormat.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\MQTT\MQTTPacket\src\MQTTPacket.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttpacket.o --omf_browse gateway\mqttpacket.crf --depend gateway\mqttpacket.d)
+I (..\Int\MQTT\MQTTPacket\src\StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTFormat.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\MQTT\MQTTPacket\src\MQTTSerializePublish.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttserializepublish.o --omf_browse gateway\mqttserializepublish.crf --depend gateway\mqttserializepublish.d)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTFormat.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\MQTT\MQTTPacket\src\MQTTSubscribeClient.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttsubscribeclient.o --omf_browse gateway\mqttsubscribeclient.crf --depend gateway\mqttsubscribeclient.d)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTFormat.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\MQTT\MQTTPacket\src\MQTTSubscribeServer.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttsubscribeserver.o --omf_browse gateway\mqttsubscribeserver.crf --depend gateway\mqttsubscribeserver.d)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTFormat.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribeClient.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttunsubscribeclient.o --omf_browse gateway\mqttunsubscribeclient.crf --depend gateway\mqttunsubscribeclient.d)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTFormat.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribeServer.c)(0x63EF80B6)(--c99 -c --cpu Cortex-M4.fp.sp -D__MICROLIB -g -O3 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc -I ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I ../Drivers/CMSIS/Include -I ../Config -I ../App -I ../Com -I ../Int -I ../FreeRTOS/Include -I ../Middle -I ../Int/W5500 -I ../Int/MQTT -I ../Int/MQTT/MQTTPacket/src-I.\RTE\_Gateway-I"D:\Program Files (x86)\KeilMdk\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include"-I"D:\Program Files (x86)\KeilMdk\Packs\Keil\STM32F4xx_DFP\2.15.0\Drivers\CMSIS\Device\ST\STM32F4xx\Include"-D__UVISION_VERSION="534" -D_RTE_ -DSTM32F407xx -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F407xx-o gateway\mqttunsubscribeserver.o --omf_browse gateway\mqttunsubscribeserver.crf --depend gateway\mqttunsubscribeserver.d)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPacket.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTConnect.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTPublish.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTSubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTUnsubscribe.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\MQTTFormat.h)(0x63EF80B6)
+I (..\Int\MQTT\MQTTPacket\src\StackTrace.h)(0x63EF80B6)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8E3CC2)
+I (D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\include\string.h)(0x5E8E3CC2)
+F (..\Config\Gateway_Config.h)(0x6B18C64D)()

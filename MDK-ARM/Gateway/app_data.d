@@ -1,0 +1,50 @@
+gateway\app_data.o: ..\App\App_Data.c
+gateway\app_data.o: ..\App\App_Data.h
+gateway\app_data.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+gateway\app_data.o: ..\App\App_SensorCfg.h
+gateway\app_data.o: ../Middle/Mid_RS485.h
+gateway\app_data.o: ../Core/Inc/main.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+gateway\app_data.o: ../Core/Inc/stm32f4xx_hal_conf.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_def.h
+gateway\app_data.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f4xx.h
+gateway\app_data.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/stm32f407xx.h
+gateway\app_data.o: ../Drivers/CMSIS/Include/core_cm4.h
+gateway\app_data.o: ../Drivers/CMSIS/Include/cmsis_version.h
+gateway\app_data.o: ../Drivers/CMSIS/Include/cmsis_compiler.h
+gateway\app_data.o: ../Drivers/CMSIS/Include/cmsis_armcc.h
+gateway\app_data.o: ../Drivers/CMSIS/Include/mpu_armv7.h
+gateway\app_data.o: ../Drivers/CMSIS/Device/ST/STM32F4xx/Include/system_stm32f4xx.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h
+gateway\app_data.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_rcc_ex.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_gpio_ex.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_exti.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_dma_ex.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_cortex.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ex.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_flash_ramfunc.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_pwr_ex.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h
+gateway\app_data.o: ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h
+gateway\app_data.o: ../FreeRTOS/Include/FreeRTOS.h
+gateway\app_data.o: ../FreeRTOS/Include/FreeRTOSConfig.h
+gateway\app_data.o: ../FreeRTOS/Include/projdefs.h
+gateway\app_data.o: ../FreeRTOS/Include/portable.h
+gateway\app_data.o: ../FreeRTOS/Include/deprecated_definitions.h
+gateway\app_data.o: ../FreeRTOS/Include/portmacro.h
+gateway\app_data.o: ../FreeRTOS/Include/mpu_wrappers.h
+gateway\app_data.o: ../Middle/Mid_Modbus.h
+gateway\app_data.o: ../FreeRTOS/Include/semphr.h
+gateway\app_data.o: ../FreeRTOS/Include/queue.h
+gateway\app_data.o: ../FreeRTOS/Include/task.h
+gateway\app_data.o: ../FreeRTOS/Include/list.h
+gateway\app_data.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+gateway\app_data.o: D:\Program Files (x86)\KeilMdk\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
